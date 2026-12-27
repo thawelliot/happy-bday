@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Happy Birthday Paul!</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@400;600;700&family=Reenie+Beanie&family=Shrikhand&display=swap">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <div class="screen">
+      <div class="stage" id="stage"><div class="track" id="track"></div></div>
+    </div>
+
+    <div class="sideboard">
+      <button class="step" id="prev" aria-label="Previous event">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17 4v16L5 12z"/></svg>
+      </button>
+      <div class="tray">
+        <div class="mounts" id="mounts" aria-hidden="true"></div>
+        <input type="range" id="range" min="0" step="any" value="0" aria-label="Move through the timeline">
+      </div>
+      <button class="step" id="next" aria-label="Next event">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4v16l12-8z"/></svg>
+      </button>
+    </div>
+    <p class="sr-only" id="status" aria-live="polite"></p>
+  </main>
+
+  <dialog id="welcome" aria-labelledby="greeting">
+    <div class="card">
+      <div class="window"><h1 id="greeting">Happy Birthday Paul!</h1></div>
+      <button class="view" id="view" autofocus>View Timeline</button>
+      <button class="popper left" aria-label="Pop the party popper">
+        <svg viewBox="0 0 100 100" aria-hidden="true">
+          <path d="M8 94 36 28 74 66Z" fill="#f2b431"/>
+          <path d="M26 52 50 76 39 81 20 62Z" fill="#d4401f"/>
+          <path d="M15 77 25 87 8 94Z" fill="#d4401f"/>
+          <ellipse cx="55" cy="47" rx="27" ry="10" transform="rotate(45 55 47)" fill="#2a1712"/>
+        </svg>
+      </button>
+      <button class="popper right" aria-label="Pop the other party popper">
+        <svg viewBox="0 0 100 100" aria-hidden="true">
+          <path d="M8 94 36 28 74 66Z" fill="#f58fb0"/>
+          <path d="M26 52 50 76 39 81 20 62Z" fill="#6c7a26"/>
+          <path d="M15 77 25 87 8 94Z" fill="#6c7a26"/>
+          <ellipse cx="55" cy="47" rx="27" ry="10" transform="rotate(45 55 47)" fill="#2a1712"/>
+        </svg>
+      </button>
+    </div>
+    <canvas id="confetti" aria-hidden="true"></canvas>
+  </dialog>
+
+  <script src="events.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
